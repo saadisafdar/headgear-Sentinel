@@ -14,6 +14,8 @@ import matplotlib.pyplot as plt
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 from ultralytics import YOLO
 
+import utils.transport
+import utils.session
 class PPE_Detection_App:
     """Main application class for PPE Detection System"""
 
